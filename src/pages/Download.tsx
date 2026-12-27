@@ -544,8 +544,20 @@ export default function Download() {
           </div>
 
           {/* 版本信息卡 */}
-          <div className="mb-10 max-w-4xl mx-auto">
+          <div className="mb-6 max-w-4xl mx-auto">
             <VersionInfoCard channel={channel} release={release} loading={loading} error={error} />
+          </div>
+
+          {/* 技术栈升级提示 */}
+          <div className="mb-8 max-w-4xl mx-auto">
+            <div className="flex items-start gap-2.5 rounded-2xl border border-accent/30 bg-accent-soft/40 px-5 py-3.5 text-xs leading-relaxed text-text-muted">
+              <Sparkles size={14} className="mt-0.5 shrink-0 text-accent" />
+              <span>
+                自 <span className="font-mono font-semibold text-text">v1.2.0</span> 版本起，.NET 版本将升级至{' '}
+                <span className="font-semibold text-text">10</span>，Avalonia 升级至{' '}
+                <span className="font-semibold text-text">12</span>。
+              </span>
+            </div>
           </div>
 
           {/* 镜像下载选项 */}
@@ -571,7 +583,7 @@ export default function Download() {
             <InfoPanel
               icon={Cpu}
               title="无需另装运行时"
-              body="安装程序与便携包都是自包含发布，已内置 .NET 8 运行时，下载后即可运行。"
+              body="安装程序与便携包都是自包含发布，已内置 .NET 运行时（v1.2.0 起为 .NET 10，此前版本为 .NET 8），下载后即可运行。"
             />
             <InfoPanel
               icon={ShieldCheck}
