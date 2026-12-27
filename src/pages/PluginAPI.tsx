@@ -200,7 +200,7 @@ export default function PluginAPI() {
             始终与 GitHub main 分支保持一致。内容涵盖插件结构、接口定义、全部 API 说明与示例插件。
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-2">
-            <Pill tone="accent">.NET 8</Pill>
+            <Pill tone="accent">.NET 10</Pill>
             <Pill tone="accent">C#</Pill>
             <Pill tone="accent">Avalonia UI</Pill>
             <Pill>事件驱动</Pill>
